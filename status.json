@@ -1,10 +1,6 @@
 {
   "soc_verlauf": [
     {
-      "soc": 40,
-      "zeit": "2026-12-01T18:55:46.621440"
-    },
-    {
       "soc": 39,
       "zeit": "2026-12-01T19:01:02.351923"
     },
@@ -47,6 +43,10 @@
     {
       "soc": 34,
       "zeit": "2026-12-01T19:50:43.156185"
+    },
+    {
+      "soc": 33,
+      "zeit": "2026-12-01T19:55:38.558650"
     }
   ],
   "schaltungen_heute": {
@@ -61,7 +61,7 @@
   "einschalt_pending_3kw": null,
   "soc_abschaltung_3kw": false,
   "letzte_schaltzeit": "2026-11-28T14:31:37.007833",
-  "letzte_aktualisierung": "2026-12-01T19:50:53.753361",
+  "letzte_aktualisierung": "2026-12-01T19:55:49.348831",
   "ausschalt_pending_3kw": null,
   "tages_datum": "2026-12-01",
   "tages_verlauf": [
@@ -2022,6 +2022,17 @@
       "bat_laden_w": 0,
       "bat_entladen_w": 921,
       "ueberschuss_w": 0
+    },
+    {
+      "zeit": "20:55",
+      "soc": 33,
+      "pv_w": 0,
+      "haus_w": 866,
+      "einspeisung_w": 0,
+      "netzbezug_w": 11,
+      "bat_laden_w": 0,
+      "bat_entladen_w": 855,
+      "ueberschuss_w": 0
     }
   ],
   "schaltpunkte_heute": [],
@@ -2030,8 +2041,8 @@
     "einspeisung_kwh": 0.0,
     "netzbezug_kwh": 6.2,
     "bat_laden_kwh": 7.3,
-    "bat_entladen_kwh": 5.7,
-    "haus_kwh": 20.4
+    "bat_entladen_kwh": 5.8,
+    "haus_kwh": 20.5
   },
   "morgenreport_datum": "2026-12-01",
   "abendreport_datum": "2026-11-30",
@@ -3292,6 +3303,13 @@
     {
       "zeit": "20:50",
       "soc": 34,
+      "ueberschuss": 0,
+      "laderate": -6.6,
+      "n_punkte": 12
+    },
+    {
+      "zeit": "20:55",
+      "soc": 33,
       "ueberschuss": 0,
       "laderate": -6.6,
       "n_punkte": 12
