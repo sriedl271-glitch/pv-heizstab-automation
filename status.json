@@ -2,10 +2,6 @@
   "soc_verlauf": [
     {
       "soc": 41,
-      "zeit": "2026-12-19T13:31:04.547986"
-    },
-    {
-      "soc": 41,
       "zeit": "2026-12-19T13:35:40.845577"
     },
     {
@@ -47,6 +43,10 @@
     {
       "soc": 40,
       "zeit": "2026-12-19T14:25:43.224151"
+    },
+    {
+      "soc": 38,
+      "zeit": "2026-12-19T14:31:03.609325"
     }
   ],
   "schaltungen_heute": {
@@ -61,7 +61,7 @@
   "einschalt_pending_3kw": null,
   "soc_abschaltung_3kw": false,
   "letzte_schaltzeit": "2026-11-28T14:31:37.007833",
-  "letzte_aktualisierung": "2026-12-19T14:25:54.024396",
+  "letzte_aktualisierung": "2026-12-19T14:31:14.889822",
   "ausschalt_pending_3kw": null,
   "tages_datum": "2026-12-19",
   "tages_verlauf": [
@@ -1318,6 +1318,17 @@
       "bat_laden_w": 209,
       "bat_entladen_w": 0,
       "ueberschuss_w": 0
+    },
+    {
+      "zeit": "15:31",
+      "soc": 38,
+      "pv_w": 493,
+      "haus_w": 3414,
+      "einspeisung_w": 9,
+      "netzbezug_w": 0,
+      "bat_laden_w": 0,
+      "bat_entladen_w": 2930,
+      "ueberschuss_w": 0
     }
   ],
   "schaltpunkte_heute": [],
@@ -1326,8 +1337,8 @@
     "einspeisung_kwh": 0.0,
     "netzbezug_kwh": 6.4,
     "bat_laden_kwh": 2.8,
-    "bat_entladen_kwh": 0.9,
-    "haus_kwh": 12.9
+    "bat_entladen_kwh": 1.1,
+    "haus_kwh": 13.1
   },
   "morgenreport_datum": "2026-12-19",
   "abendreport_datum": "2026-12-18",
@@ -2143,10 +2154,17 @@
       "ueberschuss": 0,
       "laderate": -1.1,
       "n_punkte": 12
+    },
+    {
+      "zeit": "15:31",
+      "soc": 38,
+      "ueberschuss": 0,
+      "laderate": -3.3,
+      "n_punkte": 12
     }
   ],
   "saisonale_abschaltung_6kw": "2026-12-19",
-  "saisonale_abschaltung_3kw": null,
+  "saisonale_abschaltung_3kw": "2026-12-19",
   "thermostat_pause_3kw_bis": null,
   "thermostat_pause_6kw_bis": null
 }
