@@ -1,10 +1,6 @@
 {
   "soc_verlauf": [
     {
-      "soc": 50,
-      "zeit": "2026-12-22T11:05:40.905752"
-    },
-    {
       "soc": 52,
       "zeit": "2026-12-22T11:10:47.672768"
     },
@@ -47,21 +43,25 @@
     {
       "soc": 69,
       "zeit": "2026-12-22T12:01:13.648544"
+    },
+    {
+      "soc": 100,
+      "zeit": "2026-12-22T12:05:41.978736"
     }
   ],
   "schaltungen_heute": {
     "datum": "2026-12-22",
-    "ein_3kw": 0,
+    "ein_3kw": 1,
     "aus_3kw": 0,
     "ein_6kw": 0,
     "aus_6kw": 0
   },
-  "heizstab_3kw_ein": false,
-  "modus_3kw": null,
-  "einschalt_pending_3kw": "2026-12-22T11:55:54.142380",
+  "heizstab_3kw_ein": true,
+  "modus_3kw": "EINSPEISUNG_STOPP",
+  "einschalt_pending_3kw": null,
   "soc_abschaltung_3kw": false,
-  "letzte_schaltzeit": "2026-11-28T14:31:37.007833",
-  "letzte_aktualisierung": "2026-12-22T12:01:25.121706",
+  "letzte_schaltzeit": "2026-12-22T12:06:22.839677",
+  "letzte_aktualisierung": "2026-12-22T12:06:24.135330",
   "ausschalt_pending_3kw": null,
   "tages_datum": "2026-12-22",
   "tages_verlauf": [
@@ -999,16 +999,36 @@
       "bat_laden_w": 3738,
       "bat_entladen_w": 0,
       "ueberschuss_w": 3741
+    },
+    {
+      "zeit": "13:05",
+      "soc": 100,
+      "pv_w": 1745,
+      "haus_w": 587,
+      "einspeisung_w": 1158,
+      "netzbezug_w": 0,
+      "bat_laden_w": 0,
+      "bat_entladen_w": 0,
+      "ueberschuss_w": 1158
     }
   ],
-  "schaltpunkte_heute": [],
+  "schaltpunkte_heute": [
+    {
+      "zeit": "13:05",
+      "geraet": "3kw",
+      "aktion": "EIN",
+      "soc": 100,
+      "pv_w": 1745,
+      "modus": "EINSPEISUNG_STOPP"
+    }
+  ],
   "tages_energie_isolarcloud": {
-    "pv_kwh": 9.3,
-    "einspeisung_kwh": 0.0,
+    "pv_kwh": 9.7,
+    "einspeisung_kwh": 0.2,
     "netzbezug_kwh": 5.6,
-    "bat_laden_kwh": 6.1,
+    "bat_laden_kwh": 6.2,
     "bat_entladen_kwh": 0.1,
-    "haus_kwh": 8.9
+    "haus_kwh": 9.0
   },
   "morgenreport_datum": "2026-12-22",
   "abendreport_datum": "2026-12-21",
@@ -1023,7 +1043,7 @@
   "manuell_sperre_bis": null,
   "abschalt_pruefung_datum": "2026-12-21",
   "ausschalt_pending_6kw": null,
-  "batterie_war_voll": false,
+  "batterie_war_voll": true,
   "manuell_sperre_6kw_bis": null,
   "manuell_sperre_3kw_bis": null,
   "laderate_verlauf": [
@@ -1620,6 +1640,13 @@
       "soc": 69,
       "ueberschuss": 3741,
       "laderate": 20.5,
+      "n_punkte": 12
+    },
+    {
+      "zeit": "13:05",
+      "soc": 100,
+      "ueberschuss": 1158,
+      "laderate": 52.5,
       "n_punkte": 12
     }
   ],
