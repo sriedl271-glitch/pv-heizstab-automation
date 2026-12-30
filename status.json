@@ -2,10 +2,6 @@
   "soc_verlauf": [
     {
       "soc": 66,
-      "zeit": "2026-12-30T12:31:02.593249"
-    },
-    {
-      "soc": 66,
       "zeit": "2026-12-30T12:35:57.735004"
     },
     {
@@ -47,22 +43,26 @@
     {
       "soc": 53,
       "zeit": "2026-12-30T13:25:42.509706"
+    },
+    {
+      "soc": 49,
+      "zeit": "2026-12-30T13:31:01.237365"
     }
   ],
   "schaltungen_heute": {
     "datum": "2026-12-30",
     "ein_3kw": 1,
-    "aus_3kw": 0,
+    "aus_3kw": 1,
     "ein_6kw": 0,
     "aus_6kw": 0
   },
-  "heizstab_3kw_ein": true,
-  "modus_3kw": "NORMAL",
+  "heizstab_3kw_ein": false,
+  "modus_3kw": null,
   "einschalt_pending_3kw": null,
   "soc_abschaltung_3kw": false,
-  "letzte_schaltzeit": "2026-12-30T11:51:25.673440",
-  "letzte_aktualisierung": "2026-12-30T13:25:53.933906",
-  "ausschalt_pending_3kw": "2026-12-30T13:21:16.788976",
+  "letzte_schaltzeit": "2026-12-30T13:31:43.532153",
+  "letzte_aktualisierung": "2026-12-30T13:31:45.327745",
+  "ausschalt_pending_3kw": null,
   "tages_datum": "2026-12-30",
   "tages_verlauf": [
     {
@@ -1186,6 +1186,17 @@
       "bat_laden_w": 0,
       "bat_entladen_w": 3266,
       "ueberschuss_w": 0
+    },
+    {
+      "zeit": "14:31",
+      "soc": 49,
+      "pv_w": 676,
+      "haus_w": 1292,
+      "einspeisung_w": 412,
+      "netzbezug_w": 0,
+      "bat_laden_w": 0,
+      "bat_entladen_w": 1028,
+      "ueberschuss_w": 0
     }
   ],
   "schaltpunkte_heute": [
@@ -1196,21 +1207,29 @@
       "soc": 63,
       "pv_w": 3083,
       "modus": "NORMAL"
+    },
+    {
+      "zeit": "14:31",
+      "geraet": "3kw",
+      "aktion": "AUS",
+      "soc": 49,
+      "pv_w": 676,
+      "modus": "SOC<55%"
     }
   ],
   "tages_energie_isolarcloud": {
-    "pv_kwh": 13.4,
+    "pv_kwh": 13.5,
     "einspeisung_kwh": 0.1,
     "netzbezug_kwh": 6.6,
     "bat_laden_kwh": 6.4,
-    "bat_entladen_kwh": 2.4,
-    "haus_kwh": 15.9
+    "bat_entladen_kwh": 2.8,
+    "haus_kwh": 16.4
   },
   "morgenreport_datum": "2026-12-30",
   "abendreport_datum": "2026-12-29",
   "einschalt_pending_6kw": null,
-  "einschalt_schwelle_3kw": 55,
-  "nach_ausschalt_sperre_3kw": false,
+  "einschalt_schwelle_3kw": null,
+  "nach_ausschalt_sperre_3kw": true,
   "heizstab_6kw_ein": false,
   "modus_6kw": null,
   "soc_abschaltung_6kw": false,
@@ -1936,9 +1955,16 @@
       "ueberschuss": 0,
       "laderate": -14.3,
       "n_punkte": 12
+    },
+    {
+      "zeit": "14:31",
+      "soc": 49,
+      "ueberschuss": 0,
+      "laderate": -18.5,
+      "n_punkte": 12
     }
   ],
-  "saisonale_abschaltung_6kw": null,
+  "saisonale_abschaltung_6kw": "2026-12-30",
   "saisonale_abschaltung_3kw": null,
   "thermostat_pause_3kw_bis": null,
   "thermostat_pause_6kw_bis": null
