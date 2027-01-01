@@ -1,10 +1,6 @@
 {
   "soc_verlauf": [
     {
-      "soc": 75,
-      "zeit": "2027-01-01T11:45:38.548103"
-    },
-    {
       "soc": 76,
       "zeit": "2027-01-01T11:50:42.854220"
     },
@@ -47,6 +43,10 @@
     {
       "soc": 100,
       "zeit": "2027-01-01T12:40:41.528069"
+    },
+    {
+      "soc": 98,
+      "zeit": "2027-01-01T12:45:41.476333"
     }
   ],
   "schaltungen_heute": {
@@ -61,7 +61,7 @@
   "einschalt_pending_3kw": null,
   "soc_abschaltung_3kw": false,
   "letzte_schaltzeit": "2027-01-01T12:21:21.695449",
-  "letzte_aktualisierung": "2027-01-01T12:40:52.661929",
+  "letzte_aktualisierung": "2027-01-01T12:45:56.067504",
   "ausschalt_pending_3kw": null,
   "tages_datum": "2027-01-01",
   "tages_verlauf": [
@@ -1087,6 +1087,17 @@
       "bat_laden_w": 0,
       "bat_entladen_w": 0,
       "ueberschuss_w": 3143
+    },
+    {
+      "zeit": "13:45",
+      "soc": 98,
+      "pv_w": 4388,
+      "haus_w": 5967,
+      "einspeisung_w": 2,
+      "netzbezug_w": 0,
+      "bat_laden_w": 0,
+      "bat_entladen_w": 1581,
+      "ueberschuss_w": 0
     }
   ],
   "schaltpunkte_heute": [
@@ -1108,20 +1119,20 @@
     }
   ],
   "tages_energie_isolarcloud": {
-    "pv_kwh": 19.2,
-    "einspeisung_kwh": 0.9,
+    "pv_kwh": 19.6,
+    "einspeisung_kwh": 1.1,
     "netzbezug_kwh": 5.5,
     "bat_laden_kwh": 8.3,
     "bat_entladen_kwh": 0.1,
-    "haus_kwh": 15.6
+    "haus_kwh": 15.8
   },
   "morgenreport_datum": "2027-01-01",
   "abendreport_datum": "2026-12-31",
   "einschalt_pending_6kw": null,
   "einschalt_schwelle_3kw": 55,
   "nach_ausschalt_sperre_3kw": false,
-  "heizstab_6kw_ein": true,
-  "modus_6kw": "HOCHSPEICHER",
+  "heizstab_6kw_ein": false,
+  "modus_6kw": null,
   "soc_abschaltung_6kw": false,
   "einschalt_schwelle_6kw": null,
   "nach_ausschalt_sperre_6kw": false,
@@ -1129,7 +1140,7 @@
   "abschalt_pruefung_datum": "2026-12-31",
   "ausschalt_pending_6kw": null,
   "batterie_war_voll": true,
-  "manuell_sperre_6kw_bis": null,
+  "manuell_sperre_6kw_bis": "2027-01-01T14:45:52.261828",
   "manuell_sperre_3kw_bis": null,
   "laderate_verlauf": [
     {
